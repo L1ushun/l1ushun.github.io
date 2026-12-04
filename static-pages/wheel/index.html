@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>随机抽签转盘 - 免费在线随机抽取工具 | liu的博客</title>
+    <meta name="description" content="免费在线随机抽签转盘工具，支持自定义选项，输入选项后一键旋转抽取随机结果，适合课堂点名、活动抽奖、午餐吃什么等场景。">
+    <meta name="keywords" content="随机转盘,抽签转盘,随机抽取,在线抽奖,决定转盘,幸运大转盘">
+    <link rel="canonical" href="https://l1ushun.github.io/static-pages/wheel/">
+    <link rel="icon" type="image/png" href="/img/fluid.png">
+    <meta name="theme-color" content="#f5f7fa">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="随机抽签转盘 - 免费在线随机抽取工具">
+    <meta property="og:description" content="支持自定义选项的随机抽签转盘，输入选项后一键旋转抽取随机结果。">
+    <meta property="og:url" content="https://l1ushun.github.io/static-pages/wheel/">
+    <meta property="og:image" content="https://l1ushun.github.io/img/default.png">
+    <meta property="og:site_name" content="liu的博客">
+    <meta property="og:locale" content="zh_CN">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="随机抽签转盘 - 免费在线随机抽取工具">
+    <meta name="twitter:description" content="支持自定义选项的随机抽签转盘，输入选项后一键旋转抽取随机结果。">
+
+    <!-- 结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "随机抽签转盘",
+        "url": "https://l1ushun.github.io/static-pages/wheel/",
+        "description": "免费在线随机抽签转盘工具，支持自定义选项，一键旋转抽取随机结果。",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "zh-CN",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "CNY"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>随机抽签转盘</h1>
+        
+        <div class="wheel-container">
+            <canvas id="wheel" width="400" height="400"></canvas>
+            <div class="wheel-pointer"></div>
+        </div>
+        
+        <div class="controls">
+            <div class="options-input">
+                <label for="options">输入选项（每行一个）:</label>
+                <textarea id="options" rows="5" placeholder="选项1&#10;选项2&#10;选项3"></textarea>
+            </div>
+            
+            <div class="buttons">
+                <button id="start-btn">开始抽签</button>
+                <button id="reset-btn">重置</button>
+            </div>
+        </div>
+        
+    </div>
+    
+    <div id="result-modal" class="modal">
+        <div class="modal-content">
+            <p class="modal-title">🎉 恭喜抽中</p>
+            <p id="result-text" class="modal-result"></p>
+            <button id="modal-close-btn">确定</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
